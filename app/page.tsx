@@ -4,10 +4,13 @@ import { useState } from "react"
 import Navbar from "./components/Navbar"
 import CartDrawer from "./components/CartDrawer"
 import ProductCard from "./components/ProductCard"
-import { products } from "./data/products"
+import FilterBar from "./components/FilterBar"
+import SizeComparison from "./components/SizeComparison"
+import { products as allProducts } from "./data/products"
 
 export default function Home() {
   const [cartOpen, setCartOpen] = useState(false)
+  const [filtered, setFiltered] = useState(allProducts)
 
   return (
     <>
@@ -27,11 +30,23 @@ export default function Home() {
           </p>
         </section>
 
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {products.map((product) => (
-            <ProductCard key={product.id} product={product} />
-          ))}
-        </div>
+        <FilterBar onFilter={setFiltered} />
+
+        {filtered.length === 0 ? (
+          <p className="py-16 text-center text-zinc-500">
+            No se encontraron especies con los filtros seleccionados.
+          </p>
+        ) : (
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {filtered.map((product) => (
+              <ProductCard key={product.id} product={product} />
+            ))}
+          </div>
+        )}
+
+        <section className="mt-20">
+          <SizeComparison />
+        </section>
 
         <footer className="mt-20 border-t border-pink-900/20 pt-8 text-center">
           <p className="text-sm text-zinc-600">

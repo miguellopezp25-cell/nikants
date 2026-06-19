@@ -23,12 +23,12 @@ export const products: Product[] = [
     characteristics:
       "Obreras estilizadas con patas largas; excelente exploradora; comportamiento de uso de herramientas; alta tolerancia al calor; monogínica",
     difficulty: 2,
-    image: "/ants/aphaenogaster_senilis.png",
+    image: "/ants/aphaenogaster_senilis.webp",
     gallery: [
-      "/ants/aphaenogaster_senilis.png",
-      "/colonies/obrera_senilis.jpg",
-      "/colonies/senilis.jpg",
-      "/colonies/senilis2.jpg",
+      "/ants/aphaenogaster_senilis.webp",
+      "/colonies/obrera_senilis.webp",
+      "/colonies/senilis.webp",
+      "/colonies/senilis2.webp",
     ],
     available: true,
     label: "Colonia",
@@ -56,11 +56,11 @@ export const products: Product[] = [
     characteristics:
       "Especie robusta y de rápido crecimiento; buena tolerancia a diferentes condiciones; apta para hormigueros de yeso, acrílico o módulos naturales",
     difficulty: 4,
-    image: "/ants/camponotus_angusticolis.png",
+    image: "/ants/camponotus_angusticolis.webp",
     gallery: [
-      "/ants/camponotus_angusticolis.png",
-      "/colonies/angusticollis.jpg",
-      "/colonies/angusticollis1.jpg",
+      "/ants/camponotus_angusticolis.webp",
+      "/colonies/angusticollis.webp",
+      "/colonies/angusticollis1.webp",
     ],
     available: true,
   },
@@ -87,10 +87,10 @@ export const products: Product[] = [
     characteristics:
       "Cuerpo negro con pronunciada silueta arqueada ('joroba') en el mesosoma; pilosidad corta dorada que le da aspecto aterciopelado; tolera rango moderado de humedad",
     difficulty: 2,
-    image: "/ants/camponotus_camelinus.png",
+    image: "/ants/camponotus_camelinus.webp",
     gallery: [
-      "/ants/camponotus_camelinus.png",
-      "/colonies/camelionis.png",
+      "/ants/camponotus_camelinus.webp",
+      "/colonies/camelionis.webp",
     ],
     available: true,
     label: "Colonia",
@@ -119,11 +119,11 @@ export const products: Product[] = [
     characteristics:
       "Mandíbulas fuertes y rápidas; gran capacidad de adaptación; construye nidos complejos; territorial; colonias monóginas",
     difficulty: 2,
-    image: "/ants/camponotus_chilensis.png",
+    image: "/ants/camponotus_chilensis.webp",
     gallery: [
-      "/ants/camponotus_chilensis.png",
-      "/colonies/chilenesis.jpg",
-      "/colonies/chilenesos3.png",
+      "/ants/camponotus_chilensis.webp",
+      "/colonies/chilenesis.webp",
+      "/colonies/chilenesos3.webp",
     ],
     available: true,
   },
@@ -150,12 +150,12 @@ export const products: Product[] = [
     characteristics:
       "Aspecto similar a la porcelana; reina con gran capacidad de puesta; colonia con jerarquía establecida; docilidad y rápida adaptación",
     difficulty: 3,
-    image: "/ants/camponotus_fedchenkoi.png",
+    image: "/ants/camponotus_fedchenkoi.webp",
     gallery: [
-      "/ants/camponotus_fedchenkoi.png",
-      "/colonies/fedtschenkoi.jpg",
-      "/colonies/fedtschenkoi1.jpg",
-      "/colonies/fedtschenkoi2.jpg",
+      "/ants/camponotus_fedchenkoi.webp",
+      "/colonies/fedtschenkoi.webp",
+      "/colonies/fedtschenkoi1.webp",
+      "/colonies/fedtschenkoi2.webp",
     ],
     available: true,
   },
@@ -182,8 +182,8 @@ export const products: Product[] = [
     characteristics:
       "Polimorfismo marcado; mandíbulas fuertes y dentadas; buenas forrajeadoras diurnas y nocturnas; toleran cierta variación de humedad",
     difficulty: 3,
-    image: "/ants/camponotus_maculatus_subnudus.png",
-    gallery: ["/ants/camponotus_maculatus_subnudus.png"],
+    image: "/ants/camponotus_maculatus_subnudus.webp",
+    gallery: ["/ants/camponotus_maculatus_subnudus.webp"],
     available: true,
   },
   {
@@ -207,11 +207,11 @@ export const products: Product[] = [
     characteristics:
       "Tolera bien el calor y la sequedad; reina con gran capacidad de puesta; sensible a cambios bruscos de humedad y temperaturas extremas",
     difficulty: 3,
-    image: "/ants/camponotus_morosus.png",
+    image: "/ants/camponotus_morosus.webp",
     gallery: [
-      "/ants/camponotus_morosus.png",
-      "/colonies/morosus.png",
-      "/colonies/morosus2.png",
+      "/ants/camponotus_morosus.webp",
+      "/colonies/morosus.webp",
+      "/colonies/morosus2.webp",
     ],
     available: true,
   },
@@ -238,13 +238,13 @@ export const products: Product[] = [
     characteristics:
       "Poligínica aceptada; crecimiento muy rápido; buena aceptación en formicarios artificiales; fisiogastria notoria",
     difficulty: 3,
-    image: "/ants/camponotus_nicobarensis.png",
+    image: "/ants/camponotus_nicobarensis.webp",
     gallery: [
-      "/ants/camponotus_nicobarensis.png",
-      "/colonies/nicobarensis1.jpg",
-      "/colonies/nicobarensis2.jpg",
-      "/colonies/nicobarensis3.jpg",
-      "/colonies/nicobarensis4.jpg",
+      "/ants/camponotus_nicobarensis.webp",
+      "/colonies/nicobarensis1.webp",
+      "/colonies/nicobarensis2.webp",
+      "/colonies/nicobarensis3.webp",
+      "/colonies/nicobarensis4.webp",
     ],
     available: true,
   },
@@ -272,8 +272,8 @@ export const products: Product[] = [
     characteristics:
       "Reina negra con alas ambarinas; obreras dimórficas; excelente adaptación a terrarios; gáster dorado satinado distintivo",
     difficulty: 3,
-    image: "/ants/camponotus_rosariensis.png",
-    gallery: ["/ants/camponotus_rosariensis.png"],
+    image: "/ants/camponotus_rosariensis.webp",
+    gallery: ["/ants/camponotus_rosariensis.webp"],
     available: true,
   },
   {
@@ -299,13 +299,13 @@ export const products: Product[] = [
     characteristics:
       "Cabeza de color rojo intenso distintivo; bandas doradas bien definidas en el gáster; pilosidad corta y densa; necesita humedad constante y estable",
     difficulty: 5,
-    image: "/ants/camponotus_singularis.png",
+    image: "/ants/camponotus_singularis.webp",
     gallery: [
-      "/ants/camponotus_singularis.png",
-      "/colonies/singularis.jpg",
-      "/colonies/singularis2.jpg",
-      "/colonies/singularis3.jpg",
-      "/colonies/singularis4.jpg",
+      "/ants/camponotus_singularis.webp",
+      "/colonies/singularis.webp",
+      "/colonies/singularis2.webp",
+      "/colonies/singularis3.webp",
+      "/colonies/singularis4.webp",
     ],
     available: false,
   },
@@ -332,11 +332,11 @@ export const products: Product[] = [
     characteristics:
       "Mandíbulas en forma de hoz; visión tridimensional; capacidad de saltar; gamergates (potencialmente inmortal); requiere sustrato para pupar",
     difficulty: 4,
-    image: "/ants/harpegnathos_venator.png",
+    image: "/ants/harpegnathos_venator.webp",
     gallery: [
-      "/ants/harpegnathos_venator.png",
-      "/colonies/venator1.jpg",
-      "/colonies/venator2.jpg",
+      "/ants/harpegnathos_venator.webp",
+      "/colonies/venator1.webp",
+      "/colonies/venator2.webp",
     ],
     available: true,
     label: "Colonia mediana",
@@ -364,11 +364,11 @@ export const products: Product[] = [
     characteristics:
       "Espinas propodeales desarrolladas; armadura dorsal pronunciada ('hormiga escudo'); aspecto esponjoso; colonias poco agresivas pero defensivas",
     difficulty: 3,
-    image: "/ants/meranoplus_bicolor.png",
+    image: "/ants/meranoplus_bicolor.webp",
     gallery: [
-      "/ants/meranoplus_bicolor.png",
-      "/colonies/meranoplus.jpg",
-      "/colonies/meranoplus4.png",
+      "/ants/meranoplus_bicolor.webp",
+      "/colonies/meranoplus.webp",
+      "/colonies/meranoplus4.webp",
     ],
     available: true,
     label: "Colonia",
@@ -396,11 +396,11 @@ export const products: Product[] = [
     characteristics:
       "Poligínica (varias reinas); forrajeo en pistas organizadas; gran resistencia; sin casta de soldados",
     difficulty: 1,
-    image: "/ants/messor_aciculatus.png",
+    image: "/ants/messor_aciculatus.webp",
     gallery: [
-      "/ants/messor_aciculatus.png",
-      "/colonies/messor.jpg",
-      "/colonies/messor1.jpg",
+      "/ants/messor_aciculatus.webp",
+      "/colonies/messor.webp",
+      "/colonies/messor1.webp",
     ],
     available: true,
   },
@@ -427,8 +427,8 @@ export const products: Product[] = [
     characteristics:
       "Patas largas con apariencia arácnida; gáster curvado para rociar ácido fórmico; relaciones de trofobiosis; requiere terrario vertical",
     difficulty: 5,
-    image: "/ants/myrmicaria_arachnoide.png",
-    gallery: ["/ants/myrmicaria_arachnoide.png"],
+    image: "/ants/myrmicaria_arachnoide.webp",
+    gallery: ["/ants/myrmicaria_arachnoide.webp"],
     available: true,
   },
   {
@@ -454,12 +454,12 @@ export const products: Product[] = [
     characteristics:
       "Mandíbulas grandes y dentadas; cabeza alargada; aguijón doloroso; no trepan superficies lisas; requieren sustrato para pupar",
     difficulty: 3,
-    image: "/ants/odontoponera_transversa.png",
+    image: "/ants/odontoponera_transversa.webp",
     gallery: [
-      "/ants/odontoponera_transversa.png",
-      "/colonies/odontopera.jpg",
-      "/colonies/odontopera2.jpg",
-      "/colonies/odontopera3.jpg",
+      "/ants/odontoponera_transversa.webp",
+      "/colonies/odontopera.webp",
+      "/colonies/odontopera2.webp",
+      "/colonies/odontopera3.webp",
     ],
     available: true,
   },
@@ -487,8 +487,8 @@ export const products: Product[] = [
     characteristics:
       "Dos espinas propodeales prominentes; reinas ergatoides; psamóforo ('barba') para transportar arena; no trepan superficies lisas",
     difficulty: 4,
-    image: "/ants/pogonomirmex_bispinosus.png",
-    gallery: ["/ants/pogonomirmex_bispinosus.png"],
+    image: "/ants/pogonomirmex_bispinosus.webp",
+    gallery: ["/ants/pogonomirmex_bispinosus.webp"],
     available: true,
   },
   {
@@ -513,11 +513,11 @@ export const products: Product[] = [
     characteristics:
       "Nidos de seda tejidos con larvas; espinas en el tórax; crecimiento rápido; colonias poligínicas",
     difficulty: 3,
-    image: "/ants/dives.png",
+    image: "/ants/dives.webp",
     gallery: [
-      "/ants/dives.png",
-      "/colonies/polyrhachis_dives_worker.jpg",
-      "/colonies/polyrhachis_dives_trophallaxis.jpg",
+      "/ants/dives.webp",
+      "/colonies/polyrhachis_dives_worker.webp",
+      "/colonies/polyrhachis_dives_trophallaxis.webp",
     ],
     available: true,
   },
@@ -543,9 +543,9 @@ export const products: Product[] = [
     characteristics:
       "Especie nacional robusta; buena adaptación a cautiverio; ideal para principiantes",
     difficulty: 2,
-    image: "/colonies/camponotus_substitutus_queen.png",
+    image: "/colonies/camponotus_substitutus_queen.webp",
     gallery: [
-      "/colonies/camponotus_substitutus_queen.png",
+      "/colonies/camponotus_substitutus_queen.webp",
       "/ants/placeholder.svg",
     ],
     available: true,
@@ -573,9 +573,9 @@ export const products: Product[] = [
     characteristics:
       "Especie con polimorfismo extremo; supercolonias; alto consumo de proteínas",
     difficulty: 4,
-    image: "/colonies/carebara_diversa_worker.jpg",
+    image: "/colonies/carebara_diversa_worker.webp",
     gallery: [
-      "/colonies/carebara_diversa_worker.jpg",
+      "/colonies/carebara_diversa_worker.webp",
       "/ants/placeholder.svg",
     ],
     available: false,

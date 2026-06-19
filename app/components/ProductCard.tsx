@@ -1,8 +1,10 @@
 "use client"
 
+import Image from "next/image"
 import Link from "next/link"
 import type { Product } from "../types"
 import { useCart } from "../context/CartContext"
+import { useToast } from "../context/ToastContext"
 
 const difficultyLabels: Record<number, { label: string; color: string }> = {
   1: { label: "Muy Baja", color: "text-green-400" },
@@ -14,16 +16,19 @@ const difficultyLabels: Record<number, { label: string; color: string }> = {
 
 export default function ProductCard({ product }: { product: Product }) {
   const { addItem } = useCart()
+  const { showToast } = useToast()
   const diff = difficultyLabels[product.difficulty]
 
   return (
     <div className="group relative overflow-hidden rounded-2xl border border-pink-900/20 bg-zinc-900/60 transition-all duration-300 hover:border-pink-500/50 hover:shadow-lg hover:shadow-pink-900/20">
       <Link href={`/hormiga/${product.id}`}>
         <div className="relative aspect-[4/3] overflow-hidden bg-zinc-800">
-          <img
+          <Image
             src={product.image}
             alt={product.name}
-            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+            fill
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+            className="object-cover transition-transform duration-500 group-hover:scale-110"
           />
           {!product.available && (
             <div className="absolute inset-0 flex items-center justify-center bg-black/70">
@@ -81,7 +86,7 @@ export default function ProductCard({ product }: { product: Product }) {
 
           {product.available && (
             <button
-              onClick={() => addItem(product)}
+              onClick={() => { addItem(product); showToast(`${product.name} agregada al carrito`) }}
               className="flex items-center gap-1.5 rounded-full bg-pink-600 px-4 py-2 text-sm font-medium text-white transition-all hover:bg-pink-500 hover:shadow-md hover:shadow-pink-600/30 active:scale-95"
             >
               <svg

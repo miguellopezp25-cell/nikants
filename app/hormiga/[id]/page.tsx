@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!product) return {}
   return {
     title: `${product.name} — Nikants`,
-    description: product.distribution,
+    description: `${product.name} — ${product.origin}. ${product.characteristics} Dificultad ${product.difficulty}/5.`,
   }
 }
 

@@ -5,6 +5,7 @@ import Link from "next/link"
 import type { Product } from "@/app/types"
 import type { DetailContent } from "@/app/data/detalles"
 import { useCart } from "@/app/context/CartContext"
+import { useToast } from "@/app/context/ToastContext"
 import CartDrawer from "@/app/components/CartDrawer"
 import ImageGallery from "@/app/components/ImageGallery"
 
@@ -25,6 +26,7 @@ export default function DetailClient({
 }) {
   const [cartOpen, setCartOpen] = useState(false)
   const { addItem } = useCart()
+  const { showToast } = useToast()
   const diff = difficultyLabels[product.difficulty]
 
   return (
@@ -154,7 +156,7 @@ export default function DetailClient({
 
             {product.available && (
               <button
-                onClick={() => addItem(product)}
+                onClick={() => { addItem(product); showToast(`${product.name} agregada al carrito`) }}
                 className="flex w-full items-center justify-center gap-2 rounded-full bg-pink-600 px-6 py-3 text-base font-medium text-white transition-all hover:bg-pink-500 hover:shadow-lg hover:shadow-pink-600/30 active:scale-95 sm:w-auto"
               >
                 <svg

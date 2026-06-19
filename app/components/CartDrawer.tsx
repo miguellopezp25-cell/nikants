@@ -1,5 +1,6 @@
 "use client"
 
+import Image from "next/image"
 import { useCart } from "../context/CartContext"
 import { formatWhatsAppMessage, WHATSAPP_NUMBERS } from "../lib/whatsapp"
 
@@ -66,11 +67,13 @@ export default function CartDrawer({ open, onClose }: CartDrawerProps) {
                     key={item.product.id}
                     className="flex gap-4 rounded-lg border border-pink-900/20 bg-zinc-900/50 p-3"
                   >
-                    <div className="h-16 w-16 flex-shrink-0 overflow-hidden rounded-md">
-                      <img
+                    <div className="relative h-16 w-16 flex-shrink-0 overflow-hidden rounded-md">
+                      <Image
                         src={item.product.image}
                         alt={item.product.name}
-                        className="h-full w-full object-cover"
+                        fill
+                        sizes="64px"
+                        className="object-cover"
                       />
                     </div>
                     <div className="flex flex-1 flex-col justify-between">

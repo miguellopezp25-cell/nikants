@@ -1,6 +1,7 @@
 "use client"
 
 import { useState } from "react"
+import Image from "next/image"
 
 export default function ImageGallery({ images }: { images: string[] }) {
   const [selected, setSelected] = useState(0)
@@ -10,10 +11,12 @@ export default function ImageGallery({ images }: { images: string[] }) {
   return (
     <div className="space-y-3">
       <div className="relative aspect-[16/9] overflow-hidden rounded-xl bg-zinc-800 sm:aspect-[2/1]">
-        <img
+        <Image
           src={images[selected]}
           alt=""
-          className="h-full w-full object-cover transition-opacity duration-300"
+          fill
+          sizes="(max-width: 1024px) 100vw, 1024px"
+          className="object-cover transition-opacity duration-300"
         />
         {images.length > 1 && (
           <>
@@ -82,10 +85,12 @@ export default function ImageGallery({ images }: { images: string[] }) {
                   : "border-transparent opacity-60 hover:opacity-100"
               }`}
             >
-              <img
+              <Image
                 src={img}
                 alt=""
-                className="h-full w-full object-cover"
+                fill
+                sizes="96px"
+                className="object-cover"
               />
             </button>
           ))}
