@@ -31,6 +31,10 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full bg-[#0a0a0a] font-sans text-white">
+        <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+          <div className="absolute -left-32 top-1/4 h-[500px] w-[500px] rounded-full bg-pink-500/20 blur-[120px]" />
+          <div className="absolute -right-32 top-1/3 h-[500px] w-[500px] rounded-full bg-sky-400/15 blur-[120px]" />
+        </div>
         <ToastProvider><CartProvider>{children}</CartProvider></ToastProvider>
       </body>
     </html>
