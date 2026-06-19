@@ -135,6 +135,9 @@ export default function CartDrawer({ open, onClose }: CartDrawerProps) {
               </div>
 
               <div className="space-y-2">
+                <p className="text-center text-[11px] text-zinc-500">
+                  * Envío aproximado de <span className="text-pink-400">$250-$300</span> adicionales
+                </p>
                 <p className="text-center text-xs text-zinc-500">
                   Enviar pedido a:
                 </p>

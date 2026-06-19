@@ -3,9 +3,15 @@
 import { useState, useMemo } from "react"
 import { products } from "../data/products"
 
+function getGenus(name: string): string {
+  return name.split(" ")[0]
+}
+
+const allGenera = [...new Set(products.map((p) => getGenus(p.name)))].sort()
+
 interface Filters {
   search: string
-  difficulty: number | null
+  genus: string | null
   available: boolean | null
   sort: "default" | "price-asc" | "price-desc" | "difficulty" | "name"
 }
@@ -17,16 +23,11 @@ interface FilterBarProps {
 export default function FilterBar({ onFilter }: FilterBarProps) {
   const [filters, setFilters] = useState<Filters>({
     search: "",
-    difficulty: null,
+    genus: null,
     available: null,
     sort: "default",
   })
   const [showFilters, setShowFilters] = useState(false)
-
-  const origins = useMemo(
-    () => [...new Set(products.map((p) => p.origin))].sort(),
-    []
-  )
 
   const update = (partial: Partial<Filters>) => {
     const next = { ...filters, ...partial }
@@ -44,6 +45,10 @@ export default function FilterBar({ onFilter }: FilterBarProps) {
           p.name.toLowerCase().includes(q) ||
           p.origin.toLowerCase().includes(q)
       )
+    }
+
+    if (f.genus) {
+      result = result.filter((p) => getGenus(p.name) === f.genus)
     }
 
     if (f.available !== null) {
@@ -107,6 +112,32 @@ export default function FilterBar({ onFilter }: FilterBarProps) {
           </svg>
           Filtros
         </button>
+      </div>
+
+      <div className="flex gap-2 overflow-x-auto pb-1">
+        <button
+          onClick={() => update({ genus: null })}
+          className={`shrink-0 rounded-full px-4 py-2 text-xs font-medium transition-all ${
+            filters.genus === null
+              ? "bg-pink-600 text-white"
+              : "bg-zinc-800 text-zinc-400 hover:bg-zinc-700"
+          }`}
+        >
+          Todas
+        </button>
+        {allGenera.map((g) => (
+          <button
+            key={g}
+            onClick={() => update({ genus: g })}
+            className={`shrink-0 rounded-full px-4 py-2 text-xs font-medium transition-all ${
+              filters.genus === g
+                ? "bg-pink-600 text-white"
+                : "bg-zinc-800 text-zinc-400 hover:bg-zinc-700"
+            }`}
+          >
+            {g}
+          </button>
+        ))}
       </div>
 
       {showFilters && (
