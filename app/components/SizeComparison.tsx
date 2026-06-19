@@ -2,6 +2,7 @@
 
 import { useState } from "react"
 import Link from "next/link"
+import type { Product } from "../types"
 import { products } from "../data/products"
 
 function parseQueenSize(sizeStr: string): number {

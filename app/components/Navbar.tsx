@@ -4,6 +4,12 @@ import { useState } from "react"
 import Link from "next/link"
 import { useCart } from "../context/CartContext"
 
+interface NavLink {
+  href: string
+  label: string
+  external?: boolean
+}
+
 interface NavbarProps {
   onCartClick: () => void
 }
@@ -12,12 +18,31 @@ export default function Navbar({ onCartClick }: NavbarProps) {
   const [mobileOpen, setMobileOpen] = useState(false)
   const { totalItems } = useCart()
 
-  const navLinks = [
+  const navLinks: NavLink[] = [
     { href: "/", label: "Catálogo" },
     { href: "/nosotros", label: "Nosotros" },
     { href: "/cuidados", label: "Cuidados" },
     { href: "/faq", label: "FAQ" },
+    { href: "https://kukulkan.store/", label: "Hormigueros", external: true },
   ]
+
+  function renderLink(link: NavLink, className: string) {
+    if (link.external) {
+      return (
+        <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer" className={className}>
+          {link.label}
+          <svg className="ml-1 inline-block h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+          </svg>
+        </a>
+      )
+    }
+    return (
+      <Link key={link.href} href={link.href} className={className}>
+        {link.label}
+      </Link>
+    )
+  }
 
   return (
     <header className="sticky top-0 z-40 border-b border-pink-900/30 bg-black/80 backdrop-blur-md">
@@ -38,15 +63,9 @@ export default function Navbar({ onCartClick }: NavbarProps) {
         </div>
 
         <nav className="hidden items-center gap-6 sm:flex">
-          {navLinks.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className="text-sm text-zinc-400 transition-colors hover:text-pink-400"
-            >
-              {link.label}
-            </Link>
-          ))}
+          {navLinks.map((link) =>
+            renderLink(link, "text-sm text-zinc-400 transition-colors hover:text-pink-400")
+          )}
         </nav>
 
         <div className="flex items-center gap-2">
@@ -95,16 +114,20 @@ export default function Navbar({ onCartClick }: NavbarProps) {
       {mobileOpen && (
         <div className="border-t border-pink-900/30 bg-black/95 px-4 pb-4 pt-2 sm:hidden">
           <nav className="flex flex-col gap-2">
-            {navLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                onClick={() => setMobileOpen(false)}
-                className="rounded-lg px-3 py-2 text-sm text-zinc-400 transition-colors hover:bg-pink-900/20 hover:text-pink-300"
-              >
-                {link.label}
-              </Link>
-            ))}
+            {navLinks.map((link) =>
+              link.external
+                ? renderLink(link, "rounded-lg px-3 py-2 text-sm text-zinc-400 transition-colors hover:bg-pink-900/20 hover:text-pink-300")
+                : (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    onClick={() => setMobileOpen(false)}
+                    className="rounded-lg px-3 py-2 text-sm text-zinc-400 transition-colors hover:bg-pink-900/20 hover:text-pink-300"
+                  >
+                    {link.label}
+                  </Link>
+                )
+            )}
           </nav>
         </div>
       )}

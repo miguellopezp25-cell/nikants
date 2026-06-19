@@ -75,6 +75,31 @@ export default function NosotrosPage() {
 
         <div className="rounded-2xl border border-pink-900/20 bg-zinc-900/60 p-6 sm:p-8">
           <h2 className="mb-4 text-xl font-semibold text-white">
+            Hormigueros Profesionales
+          </h2>
+          <p className="mb-4 text-sm leading-relaxed text-zinc-400">
+            Trabajamos con <strong className="text-pink-400">Kukulkan 3K</strong>,
+            fabricantes de hormigueros profesionales hechos con tecnología 3D y
+            corte láser. Bebederos, racks, forrajeos y módulos personalizados
+            para todo tipo de especies.
+          </p>
+          <a
+            href="https://kukulkan.store/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 rounded-full bg-pink-600 px-5 py-2.5 text-sm font-medium text-white transition-all hover:bg-pink-500"
+          >
+            Visitar Kukulkan.store
+            <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            </svg>
+          </a>
+        </div>
+
+        <hr className="my-10 border-pink-900/20" />
+
+        <div className="rounded-2xl border border-pink-900/20 bg-zinc-900/60 p-6 sm:p-8">
+          <h2 className="mb-4 text-xl font-semibold text-white">
             Contacto
           </h2>
           <div className="space-y-3 text-sm text-zinc-400">
